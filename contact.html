@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & RÃ©servation â€” Le Terrier Â· Bar Cocktails prÃ¨s de NÃ®mes</title>
+  <meta name="description" content="RÃ©servez votre table au Terrier. Ouvert du mercredi au dimanche, 17h-00h. PrÃ¨s de Codognan, Ã  15 minutes de NÃ®mes. Contactez-nous par tÃ©lÃ©phone ou Instagram.">
+  <meta property="og:title" content="Contact &amp; Réservation — Le Terrier">
+  <meta property="og:description" content="Réservez votre table au Terrier. Ouvert du mercredi au dimanche, 17h-00h. Près de Nîmes.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <!-- <link rel="icon" href="favicon.ico" type="image/x-icon"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announce" role="banner">
+    Ouverture prochaine â€” Restez connectÃ©s pour la date officielle
+    <button class="announce__close" aria-label="Fermer">&times;</button>
+  </div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">Le Terrier</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Accueil</a></li>
+          <li><a href="concept.html" class="nav__link">Le Concept</a></li>
+          <li><a href="carte.html" class="nav__link">Notre Carte</a></li>
+          <li><a href="evenements.html" class="nav__link">Ã‰vÃ©nements</a></li>
+          <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+          <li><a href="contact.html" class="nav__link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <canvas id="atmosphere" class="canvas-atmo"></canvas>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero__sur">On vous attend</p>
+      <h1 class="page-hero__title">Contact & RÃ©servation</h1>
+      <p class="page-hero__sub">Mercredi au dimanche, de 17h Ã  minuit</p>
+    </div>
+  </section>
+
+  <!-- CONTACT + FORMULAIRE -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- INFOS -->
+        <div>
+          <div class="contact-block reveal">
+            <p class="contact-block__title">Horaires</p>
+            <p class="contact-block__text">
+              Mercredi â€” Dimanche<br>
+              17h00 â€” 00h00<br>
+              <span class="contact-block__note">FermÃ© lundi & mardi</span>
+            </p>
+          </div>
+
+          <div class="contact-block reveal">
+            <p class="contact-block__title">Adresse</p>
+            <p class="contact-block__text">
+              Proche Codognan<br>
+              30920 â€” Gard<br>
+              <span class="contact-block__note">Ã€ 15 min de NÃ®mes</span>
+            </p>
+          </div>
+
+          <div class="contact-block reveal">
+            <p class="contact-block__title">Nous suivre</p>
+            <p class="contact-block__text">
+              <!-- INSTAGRAM â€” remplacer # -->
+              <a href="#">Instagram @leterrier.bar</a>
+            </p>
+          </div>
+
+          <!-- MAP â€” remplacer par votre iframe Google Maps -->
+          <div class="map-wrapper reveal">
+            <div class="map-placeholder">
+              Google Maps Â· Ã€ intÃ©grer
+            </div>
+            <!--
+              <iframe src="https://www.google.com/maps/embed?pb=VOTRE_EMBED_URL" allowfullscreen loading="lazy"></iframe>
+            -->
+          </div>
+        </div>
+
+        <!-- FORMULAIRE -->
+        <div>
+          <div class="stitle stitle--left reveal">
+            <p class="stitle__sur">RÃ©servation</p>
+            <h2 class="stitle__main stitle__main--sm">RÃ©server une table</h2>
+            <span class="gold-sep gold-sep--left"></span>
+          </div>
+
+          <!-- ACTION â€” remplacer par Formspree/Netlify -->
+          <form class="form reveal" data-form>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="name">Nom</label>
+                <input class="form__input" type="text" id="name" name="name" required>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="email">Email</label>
+                <input class="form__input" type="email" id="email" name="email" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="phone">TÃ©lÃ©phone</label>
+                <input class="form__input" type="tel" id="phone" name="phone">
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="type">Type</label>
+                <select class="form__select" id="type" name="type">
+                  <option value="reservation">RÃ©servation</option>
+                  <option value="privatisation">Privatisation</option>
+                  <option value="info">Renseignement</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="date">Date souhaitÃ©e</label>
+                <input class="form__input" type="date" id="date" name="date">
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="guests">Nombre de personnes</label>
+                <select class="form__select" id="guests" name="guests">
+                  <option value="2">2 personnes</option>
+                  <option value="3">3 personnes</option>
+                  <option value="4">4 personnes</option>
+                  <option value="5">5 personnes</option>
+                  <option value="6">6 personnes</option>
+                  <option value="7+">7 et plus</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="espace">Espace prÃ©fÃ©rÃ©</label>
+              <select class="form__select" id="espace" name="espace">
+                <option value="indifferent">IndiffÃ©rent</option>
+                <option value="rdc">Rez-de-chaussÃ©e (L'Antre)</option>
+                <option value="etage">Ã‰tage (Le Perchoir)</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="message">Message (optionnel)</label>
+              <textarea class="form__textarea" id="message" name="message" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn--filled btn--start">Envoyer</button>
+          </form>
+
+          <div class="form__success">
+            <p class="stitle__sur">Merci !</p>
+            <h3 class="stitle__main stitle__main--sm">Demande envoyÃ©e</h3>
+            <p class="card__text">Nous revenons vers vous trÃ¨s vite. Ã€ bientÃ´t au repaire.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-pad bg-accent">
+    <div class="container">
+      <div class="stitle reveal">
+        <p class="stitle__sur">Vos questions</p>
+        <h2 class="stitle__main">FAQ</h2>
+        <span class="gold-sep"></span>
+      </div>
+      <div class="faq reveal">
+
+        <div class="faq__item">
+          <button class="faq__q">La rÃ©servation est-elle obligatoire ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">RecommandÃ©e mais pas obligatoire. Le week-end, on conseille fortement de rÃ©server pour garantir votre table, surtout au rez-de-chaussÃ©e.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Y a-t-il un parking ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Oui, parking gratuit Ã  proximitÃ© immÃ©diate. L'avantage du semi-rural â€” pas de galÃ¨re pour se garer.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Le lieu est-il accessible PMR ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Le rez-de-chaussÃ©e est accessible aux personnes Ã  mobilitÃ© rÃ©duite. L'Ã©tage est accessible par escalier uniquement.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Les animaux sont-ils acceptÃ©s ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Les chiens calmes sont les bienvenus en salle. On leur prÃ©voit mÃªme un bol d'eau.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Peut-on venir en groupe ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Bien sÃ»r. Pour les groupes de plus de 8 personnes, contactez-nous pour organiser au mieux votre soirÃ©e. Privatisation possible jusqu'Ã  60 personnes.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Y a-t-il des options vÃ©gÃ©tariennes ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Oui : burrata, champignons Ã  la plancha, Å“uf parfait, verrines gaspacho, olives, fromages affinÃ©s. La carte est pensÃ©e pour que chacun y trouve son bonheur.</div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__q">Quels moyens de paiement acceptez-vous ?<span class="faq__icon">+</span></button>
+          <div class="faq__a">Carte bancaire et espÃ¨ces. Pas de chÃ¨ques.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__logo">Le Terrier</p>
+    <p class="footer__tag">Bar Ã  Cocktails & Tapas â€” Speakeasy MÃ©diterranÃ©en</p>
+    <nav class="footer__links">
+      <a href="carte.html" class="footer__link">La Carte</a>
+      <a href="concept.html" class="footer__link">Le Concept</a>
+      <a href="evenements.html" class="footer__link">Ã‰vÃ©nements</a>
+      <a href="contact.html" class="footer__link">Contact</a>
+      <a href="#" class="footer__link" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="footer__legal">L'abus d'alcool est dangereux pour la santÃ©. Ã€ consommer avec modÃ©ration.<br>Â© 2026 Le Terrier â€” Tous droits rÃ©servÃ©s</p>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

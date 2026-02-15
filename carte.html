@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notre Carte â€” Le Terrier Â· Cocktails Signatures & Tapas du Sud</title>
+  <meta name="description" content="Cocktails signatures dÃ¨s 10â‚¬, tapas mÃ©diterranÃ©ennes, vins du Languedoc. DÃ©couvrez la carte du Terrier : formules, classiques revisitÃ©s, tapas du marchÃ©.">
+  <meta property="og:title" content="Notre Carte — Le Terrier · Cocktails Signatures &amp; Tapas du Sud">
+  <meta property="og:description" content="Cocktails signatures dès 10€, tapas méditerranéennes, vins du Languedoc. Découvrez la carte du Terrier.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <!-- <link rel="icon" href="favicon.ico" type="image/x-icon"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Schema.org Menu -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "name": "Carte du Terrier",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Cocktails Signatures",
+        "hasMenuItem": [
+          {"@type":"MenuItem","name":"Le Terrier","description":"Gin, miel de garrigue, thym frais, citron, tonic artisanal","offers":{"@type":"Offer","price":"10","priceCurrency":"EUR"}},
+          {"@type":"MenuItem","name":"L'Embuscade","description":"Mezcal, pamplemousse rose, sirop de romarin, piment d'Espelette","offers":{"@type":"Offer","price":"10","priceCurrency":"EUR"}},
+          {"@type":"MenuItem","name":"Nuit Fauve","description":"Rhum ambrÃ©, passion, lait de coco, vanille, zeste de combava","offers":{"@type":"Offer","price":"10","priceCurrency":"EUR"}}
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Tapas",
+        "hasMenuItem": [
+          {"@type":"MenuItem","name":"Tataki de Thon Rouge","offers":{"@type":"Offer","price":"11","priceCurrency":"EUR"}},
+          {"@type":"MenuItem","name":"Gambas Ã  la Plancha","offers":{"@type":"Offer","price":"11","priceCurrency":"EUR"}},
+          {"@type":"MenuItem","name":"Poulpe GrillÃ©","offers":{"@type":"Offer","price":"16","priceCurrency":"EUR"}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="announce" role="banner">
+    Ouverture prochaine â€” Restez connectÃ©s pour la date officielle
+    <button class="announce__close" aria-label="Fermer">&times;</button>
+  </div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">Le Terrier</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Accueil</a></li>
+          <li><a href="concept.html" class="nav__link">Le Concept</a></li>
+          <li><a href="carte.html" class="nav__link active">Notre Carte</a></li>
+          <li><a href="evenements.html" class="nav__link">Ã‰vÃ©nements</a></li>
+          <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <canvas id="atmosphere" class="canvas-atmo"></canvas>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero__sur">Du marchÃ© au comptoir</p>
+      <h1 class="page-hero__title">Notre Carte</h1>
+      <p class="page-hero__sub">Produits nobles, recettes du Sud, simplicitÃ© mÃ©diterranÃ©enne</p>
+    </div>
+  </section>
+
+  <!-- MENU NAV STICKY -->
+  <nav class="menu-nav" aria-label="CatÃ©gories de la carte">
+    <ul class="menu-nav__list">
+      <li><a href="#formules" class="menu-nav__link active">Formules</a></li>
+      <li><a href="#signatures" class="menu-nav__link">Signatures</a></li>
+      <li><a href="#classiques" class="menu-nav__link">Classiques</a></li>
+      <li><a href="#sans-alcool" class="menu-nav__link">Sans Alcool</a></li>
+      <li><a href="#petites-tapas" class="menu-nav__link">Petites Tapas</a></li>
+      <li><a href="#tapas" class="menu-nav__link">Tapas</a></li>
+      <li><a href="#tapas-signatures" class="menu-nav__link">Tapas Signatures</a></li>
+      <li><a href="#vins" class="menu-nav__link">Vins</a></li>
+    </ul>
+  </nav>
+
+  <main class="section-pad">
+    <div class="container">
+
+      <!-- FORMULES -->
+      <section class="menu-cat" id="formules">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">Nos Formules</p>
+          <h2 class="menu-cat__title">Les Rituels</h2>
+          <p class="menu-cat__sub">Laissez-vous guider â€” tapas au choix parmi Petites Tapas & Tapas</p>
+        </div>
+        <div class="grid-3">
+          <div class="formule reveal reveal-d1">
+            <h3 class="formule__name">L'EntrÃ©e du Terrier</h3>
+            <p class="formule__price">23 â‚¬</p>
+            <p class="formule__desc">3 tapas au choix + 1 cocktail</p>
+            <p class="formule__note">L'initiation parfaite</p>
+          </div>
+          <div class="formule formule--featured reveal reveal-d2">
+            <span class="formule__badge">RecommandÃ©</span>
+            <h3 class="formule__name">La TaniÃ¨re</h3>
+            <p class="formule__price">40 â‚¬</p>
+            <p class="formule__desc">5 tapas au choix + 2 cocktails</p>
+            <p class="formule__note">Pour s'installer confortablement</p>
+          </div>
+          <div class="formule reveal reveal-d3">
+            <h3 class="formule__name">Le Festin du Renard</h3>
+            <p class="formule__price">55 â‚¬</p>
+            <p class="formule__desc">7 tapas au choix + 2 cocktails + 1 planche Ã  partager</p>
+            <p class="formule__note">Pour deux Â· L'expÃ©rience complÃ¨te</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- COCKTAILS SIGNATURES -->
+      <section class="menu-cat" id="signatures">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">CrÃ©ations originales</p>
+          <h2 class="menu-cat__title">Cocktails Signatures</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Le Terrier</h3>
+              <p class="menu-item__comp">Gin, miel de garrigue, thym frais, citron, tonic artisanal</p>
+              <p class="menu-item__accent">Frais, herbacÃ©, ancrÃ© dans le Sud â€” notre carte de visite</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">L'Embuscade</h3>
+              <p class="menu-item__comp">Mezcal, pamplemousse rose, sirop de romarin, piment d'Espelette</p>
+              <p class="menu-item__accent">FumÃ©, surprenant, avec une morsure finale</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Nuit Fauve</h3>
+              <p class="menu-item__comp">Rhum ambrÃ©, passion, lait de coco, vanille, zeste de combava</p>
+              <p class="menu-item__accent">Rond, enveloppant, tropical â€” le cocktail du velours</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Le Refuge</h3>
+              <p class="menu-item__comp">Bourbon, sirop d'Ã©rable, bitter orange, cerise amarena, zeste fumÃ©</p>
+              <p class="menu-item__accent">Un Old Fashioned revisitÃ© â€” chaud, rÃ©confortant</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Brume d'Ã‰tÃ©</h3>
+              <p class="menu-item__comp">Vodka, concombre, basilic frais, citron vert, fleur de sureau</p>
+              <p class="menu-item__accent">LÃ©ger, cristallin, le cocktail d'ouverture de soirÃ©e</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Terre Rouge</h3>
+              <p class="menu-item__comp">Tequila reposado, betterave, gingembre, agave, citron</p>
+              <p class="menu-item__accent">Terreux, original, d'un rouge profond spectaculaire</p>
+            </div>
+            <span class="menu-item__price">10 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLASSIQUES REVISITÃ‰S -->
+      <section class="menu-cat" id="classiques">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">Les incontournables</p>
+          <h2 class="menu-cat__title">Classiques RevisitÃ©s</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Spritz des Garrigues</h3>
+              <p class="menu-item__comp">Aperol, prosecco, lavande, olive verte</p>
+              <p class="menu-item__accent">Le Spritz local â€” la lavande change tout</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Negroni du Sud</h3>
+              <p class="menu-item__comp">Gin, Campari, vermouth rouge infusÃ© au romarin</p>
+              <p class="menu-item__accent">Amer, puissant, parfumÃ©</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Mojito Sauvage</h3>
+              <p class="menu-item__comp">Rhum blanc, menthe sauvage, citron vert, sirop thym-citron</p>
+              <p class="menu-item__accent">Plus complexe, plus garrigue</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Paloma RosÃ©e</h3>
+              <p class="menu-item__comp">Tequila, pamplemousse, hibiscus, sel de Camargue</p>
+              <p class="menu-item__accent">Rose, salÃ©e â€” le Mexique croise le sud de France</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SANS ALCOOL -->
+      <section class="menu-cat" id="sans-alcool">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">ZÃ©ro alcool, zÃ©ro compromis</p>
+          <h2 class="menu-cat__title">Sans Alcool</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Le Doux Terrier</h3>
+              <p class="menu-item__comp">Tonic artisanal, miel, thym, citron, ginger beer</p>
+              <p class="menu-item__accent">Le miroir sans alcool de notre signature</p>
+            </div>
+            <span class="menu-item__price">7 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Jardin Secret</h3>
+              <p class="menu-item__comp">Concombre, basilic, pomme verte, citron vert, eau pÃ©tillante</p>
+              <p class="menu-item__accent">Vert, frais, Ã©lÃ©gant</p>
+            </div>
+            <span class="menu-item__price">7 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Flamme Douce</h3>
+              <p class="menu-item__comp">Passion, mangue, gingembre, piment doux, lait de coco</p>
+              <p class="menu-item__accent">Exotique et Ã©picÃ©, sans compromis</p>
+            </div>
+            <span class="menu-item__price">7 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PETITES TAPAS -->
+      <section class="menu-cat" id="petites-tapas">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">Pour commencer</p>
+          <h2 class="menu-cat__title">Petites Tapas</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Olives CassÃ©es & Amandes GrillÃ©es</h3>
+              <p class="menu-item__comp">Olives de NÃ®mes, amandes, fleur de sel, romarin</p>
+            </div>
+            <span class="menu-item__price">5 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Verrines Gaspacho & ChÃ¨vre</h3>
+              <p class="menu-item__comp">Gaspacho de betterave, crÃ¨me de chÃ¨vre frais, noisettes torrÃ©fiÃ©es</p>
+            </div>
+            <span class="menu-item__price">5 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Pan con Tomate & Anchois de Collioure</h3>
+              <p class="menu-item__comp">Pain grillÃ© frottÃ© tomate, ail, anchois, huile d'olive vierge</p>
+            </div>
+            <span class="menu-item__price">6 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Croquetas au Jambon IbÃ©rique</h3>
+              <p class="menu-item__comp">BÃ©chamel fondante, jambon Bellota, panure croustillante</p>
+              <p class="menu-item__note">x3</p>
+            </div>
+            <span class="menu-item__price">6 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Piquillos farcis Ã  la Brandade</h3>
+              <p class="menu-item__comp">Poivrons piquillos, brandade de NÃ®mes, huile d'olive fumÃ©e</p>
+            </div>
+            <span class="menu-item__price">6 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Å’uf Parfait, Parmesan & Truffe</h3>
+              <p class="menu-item__comp">Å’uf basse tempÃ©rature, fondue de parmesan, copeaux de truffe d'Ã©tÃ©</p>
+            </div>
+            <span class="menu-item__price">6 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAPAS -->
+      <section class="menu-cat" id="tapas">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">Du marchÃ© Ã  l'assiette</p>
+          <h2 class="menu-cat__title">Tapas</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Burrata, Tomates Confites & Pistache</h3>
+              <p class="menu-item__comp">Burrata des Pouilles, tomates sÃ©chÃ©es, pesto pistache-basilic</p>
+              <p class="menu-item__note">Burrata 125 g</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Calamars Frits, AÃ¯oli SafranÃ©</h3>
+              <p class="menu-item__comp">Calamars en tempura lÃ©gÃ¨re, aÃ¯oli au safran des CÃ©vennes</p>
+            </div>
+            <span class="menu-item__price">8 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Champignons Ã  la Plancha</h3>
+              <p class="menu-item__comp">Champignons de saison grillÃ©s, jaune d'Å“uf confit, copeaux ibÃ©riques</p>
+            </div>
+            <span class="menu-item__price">9 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Gambas Ã  la Plancha</h3>
+              <p class="menu-item__comp">Gambas entiÃ¨res grillÃ©es, ail confit, piment doux, persil plat</p>
+              <p class="menu-item__note">4 piÃ¨ces</p>
+            </div>
+            <span class="menu-item__price">11 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Tataki de Thon Rouge</h3>
+              <p class="menu-item__comp">Thon rouge snackÃ©, sÃ©same noir, ponzu maison, ciboulette</p>
+              <p class="menu-item__note">~120 g</p>
+            </div>
+            <span class="menu-item__price">11 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Tataki de BÅ“uf de l'Aubrac</h3>
+              <p class="menu-item__comp">BÅ“uf d'Aubrac snackÃ©, roquette, parmesan 24 mois, vinaigrette truffe</p>
+              <p class="menu-item__note">~120 g</p>
+            </div>
+            <span class="menu-item__price">11 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAPAS SIGNATURES -->
+      <section class="menu-cat" id="tapas-signatures">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">Les incontournables</p>
+          <h2 class="menu-cat__title">Tapas Signatures</h2>
+        </div>
+        <div class="reveal">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Planche de Fromages AffinÃ©s</h3>
+              <p class="menu-item__comp">Ossau-iraty, comtÃ© 18 mois, roquefort, chÃ¨vre cendrÃ©, confiture de figue</p>
+              <p class="menu-item__note">5 fromages Â· ~200 g</p>
+            </div>
+            <span class="menu-item__price">12 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Tartare de BÅ“uf Aubrac au Couteau</h3>
+              <p class="menu-item__comp">BÅ“uf coupÃ© au couteau, cÃ¢pres, Ã©chalotes, jaune d'Å“uf, tuiles de pain</p>
+              <p class="menu-item__note">~150 g Â· CoupÃ© minute</p>
+            </div>
+            <span class="menu-item__price">14 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Poulpe GrillÃ©</h3>
+              <p class="menu-item__comp">Poulpe tendre grillÃ©, grenailles confites, pimentÃ³n de la Vera</p>
+              <p class="menu-item__note">~160 g Â· Cuisson basse tempÃ©rature</p>
+            </div>
+            <span class="menu-item__price">16 â‚¬</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <h3 class="menu-item__name">Planche IbÃ©rique Â« Grand Cru Â»</h3>
+              <p class="menu-item__comp">Jambon Bellota 36 mois, lomo, chorizo ibÃ©rique, pan cristal, tomate</p>
+              <p class="menu-item__note">Planche ~180 g de charcuterie</p>
+            </div>
+            <span class="menu-item__price">16 â‚¬</span>
+          </div>
+        </div>
+
+        <!-- LA GRANDE TABLÃ‰E -->
+        <div class="grande-tablee reveal">
+          <h3 class="grande-tablee__title">La Grande TablÃ©e</h3>
+          <p class="grande-tablee__price">22 â‚¬</p>
+          <p class="grande-tablee__desc">Notre planche signature Ã  partager â€” croquetas, charcuterie ibÃ©rique, burrata, olives, pan con tomate & gambas</p>
+          <p class="grande-tablee__note">Incluse dans la formule Â« Le Festin du Renard Â»</p>
+        </div>
+      </section>
+
+      <!-- VINS -->
+      <section class="menu-cat" id="vins">
+        <div class="menu-cat__head reveal">
+          <p class="menu-cat__sur">SÃ©lection du sommelier</p>
+          <h2 class="menu-cat__title">Vins au Verre</h2>
+        </div>
+
+        <h4 class="vins-label reveal">Blancs</h4>
+        <div class="vins-grid reveal">
+          <div class="vin-card">
+            <div><p class="vin-card__name">CostiÃ¨res de NÃ®mes</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">6 â‚¬</span>
+          </div>
+          <div class="vin-card">
+            <div><p class="vin-card__name">Picpoul de Pinet</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">5 â‚¬</span>
+          </div>
+        </div>
+
+        <h4 class="vins-label reveal">RosÃ©s</h4>
+        <div class="vins-grid reveal">
+          <div class="vin-card">
+            <div><p class="vin-card__name">Tavel</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">6 â‚¬</span>
+          </div>
+          <div class="vin-card">
+            <div><p class="vin-card__name">CostiÃ¨res de NÃ®mes</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">5 â‚¬</span>
+          </div>
+        </div>
+
+        <h4 class="vins-label reveal">Rouges</h4>
+        <div class="vins-grid reveal">
+          <div class="vin-card">
+            <div><p class="vin-card__name">Pic Saint-Loup</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">7 â‚¬</span>
+          </div>
+          <div class="vin-card">
+            <div><p class="vin-card__name">CostiÃ¨res de NÃ®mes</p><p class="vin-card__detail">Verre 12 cl</p></div>
+            <span class="vin-card__price">6 â‚¬</span>
+          </div>
+        </div>
+
+        <h4 class="vins-label reveal">CuvÃ©es Premium</h4>
+        <div class="vins-grid reveal">
+          <div class="vin-card">
+            <div><p class="vin-card__name">ChÃ¢teauneuf-du-Pape</p><p class="vin-card__detail">Verre 10 cl Â· CuvÃ©e premium</p></div>
+            <span class="vin-card__price">10 â‚¬</span>
+          </div>
+          <div class="vin-card">
+            <div><p class="vin-card__name">Terrasses du Larzac</p><p class="vin-card__detail">Verre 10 cl Â· CuvÃ©e premium</p></div>
+            <span class="vin-card__price">8 â‚¬</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MENTIONS -->
+      <div class="legal-notice reveal">
+        <p>L'abus d'alcool est dangereux pour la santÃ©. Ã€ consommer avec modÃ©ration.</p>
+        <p>Tous nos produits peuvent contenir des allergÃ¨nes. N'hÃ©sitez pas Ã  nous consulter.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <a href="contact.html" class="float-cta">RÃ©server</a>
+
+  <footer class="footer">
+    <p class="footer__logo">Le Terrier</p>
+    <p class="footer__tag">Bar Ã  Cocktails & Tapas â€” Speakeasy MÃ©diterranÃ©en</p>
+    <nav class="footer__links">
+      <a href="carte.html" class="footer__link">La Carte</a>
+      <a href="concept.html" class="footer__link">Le Concept</a>
+      <a href="evenements.html" class="footer__link">Ã‰vÃ©nements</a>
+      <a href="contact.html" class="footer__link">Contact</a>
+      <a href="#" class="footer__link" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="footer__legal">Â© 2026 Le Terrier â€” Tous droits rÃ©servÃ©s</p>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

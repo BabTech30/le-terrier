@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Terrier â€” Bar Ã  Cocktails & Tapas Â· Speakeasy MÃ©diterranÃ©en</title>
+  <meta name="description" content="Le Terrier, bar Ã  cocktails et tapas de style speakeasy mÃ©diterranÃ©en prÃ¨s de NÃ®mes. Cocktails signatures, tapas du Sud, ambiance intimiste. Ouvert du mercredi au dimanche.">
+  <meta property="og:title" content="Le Terrier — Bar à Cocktails &amp; Tapas · Speakeasy Méditerranéen">
+  <meta property="og:description" content="Cocktails signatures, tapas du Sud, ambiance intimiste. Ouvert du mercredi au dimanche près de Nîmes.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <!-- <meta property="og:image" content="https://leterrier.bar/images/og-cover.jpg"> -->
+  <!-- <link rel="icon" href="favicon.ico" type="image/x-icon"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "Le Terrier",
+    "description": "Bar Ã  cocktails et tapas de style speakeasy mÃ©diterranÃ©en",
+    "url": "https://leterrier.bar",
+    "servesCuisine": ["Tapas", "Cocktails", "MÃ©diterranÃ©en"],
+    "priceRange": "â‚¬â‚¬",
+    "openingHours": ["We-Su 17:00-00:00"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Codognan",
+      "addressRegion": "Gard",
+      "postalCode": "30920",
+      "addressCountry": "FR"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- BANDEAU ANNONCE â€” modifier le texte ici -->
+  <div class="announce" role="banner">
+    Ouverture prochaine â€” Restez connectÃ©s pour la date officielle
+    <button class="announce__close" aria-label="Fermer">&times;</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">Le Terrier</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link active">Accueil</a></li>
+          <li><a href="concept.html" class="nav__link">Le Concept</a></li>
+          <li><a href="carte.html" class="nav__link">Notre Carte</a></li>
+          <li><a href="evenements.html" class="nav__link">Ã‰vÃ©nements</a></li>
+          <li><a href="galerie.html" class="nav__link">Galerie</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ATMOSPHERE CANVAS -->
+  <canvas id="atmosphere" class="canvas-atmo"></canvas>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__corner hero__corner--tl"></div>
+    <div class="hero__corner hero__corner--tr"></div>
+    <div class="hero__corner hero__corner--bl"></div>
+    <div class="hero__corner hero__corner--br"></div>
+    <div class="hero__content">
+      <p class="hero__sur">Bar Ã  Cocktails & Tapas</p>
+      <h1 class="hero__title">Le Terrier</h1>
+      <p class="hero__sub">Entrez dans le repaire</p>
+      <a href="carte.html" class="btn">DÃ©couvrir la carte</a>
+    </div>
+    <div class="hero__scroll">
+      <span>DÃ©couvrir</span>
+      <span>â†“</span>
+    </div>
+  </section>
+
+  <!-- ESPACES TEASER -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="stitle reveal">
+        <p class="stitle__sur">Deux ambiances, un repaire</p>
+        <h2 class="stitle__main">Nos Espaces</h2>
+        <span class="gold-sep"></span>
+      </div>
+      <div class="spaces-teaser">
+        <div class="card reveal reveal-d1">
+          <p class="card__label">Rez-de-chaussÃ©e Â· 25 places</p>
+          <h3 class="card__title">L'Antre</h3>
+          <p class="card__text">Service Ã  table, formules et tapas. L'expÃ©rience complÃ¨te dans un cadre intimiste oÃ¹ chaque dÃ©tail est pensÃ© pour le partage.</p>
+        </div>
+        <div class="card reveal reveal-d2">
+          <p class="card__label">Ã‰tage Â· 35 places</p>
+          <h3 class="card__title">Le Perchoir</h3>
+          <p class="card__text">Bar et comptoir, cocktails et vins au verre. Plus dÃ©contractÃ©, plus spontanÃ© â€” l'endroit oÃ¹ la soirÃ©e prend vie.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL DU TERRIER â€” modifier les 3 cartes ici -->
+  <section class="section-pad bg-accent">
+    <div class="container">
+      <div class="stitle reveal">
+        <p class="stitle__sur">Les derniÃ¨res nouvelles</p>
+        <h2 class="stitle__main">Journal du Terrier</h2>
+        <span class="gold-sep"></span>
+      </div>
+      <div class="journal-grid">
+
+        <div class="card reveal reveal-d1">
+          <p class="journal__date">FÃ©vrier 2026</p>
+          <h3 class="card__title">Les travaux avancent</h3>
+          <p class="card__text">Le repaire prend forme. Les murs respirent dÃ©jÃ  le bordeaux et l'or. BientÃ´t, on vous ouvre la porte.</p>
+        </div>
+
+        <div class="card reveal reveal-d2">
+          <p class="journal__date">FÃ©vrier 2026</p>
+          <h3 class="card__title">La carte se dessine</h3>
+          <p class="card__text">Six cocktails signatures, des tapas du marchÃ©, des vins de la rÃ©gion. On a pensÃ© chaque dÃ©tail pour vous.</p>
+        </div>
+
+        <div class="card reveal reveal-d3">
+          <p class="journal__date">BientÃ´t</p>
+          <h3 class="card__title">Save the date</h3>
+          <p class="card__text">La date d'ouverture arrive. Suivez-nous sur Instagram pour Ãªtre les premiers Ã  entrer dans le repaire.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS GOOGLE â€” modifier score, avis et lien ici -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="reviews reveal">
+        <div class="stitle">
+          <p class="stitle__sur">Ce qu'ils en disent</p>
+          <h2 class="stitle__main">Avis Google</h2>
+          <span class="gold-sep"></span>
+        </div>
+        <p class="reviews__stars">â˜…â˜…â˜…â˜…â˜…</p>
+        <p class="reviews__score">5.0 / 5</p>
+        <p class="reviews__count">BasÃ© sur les premiers avis</p>
+        <div class="reviews-grid">
+
+          <div class="review reveal reveal-d1">
+            <p class="review__text">Â« Un lieu hors du temps. Les cocktails sont impeccables, les tapas fondantes. On se croirait Ã  Barcelone avec le charme du Sud en plus. Â»</p>
+            <p class="review__author">â€” Marie L.</p>
+          </div>
+
+          <div class="review reveal reveal-d2">
+            <p class="review__text">Â« Enfin un bar qui ose la qualitÃ© sans casser les prix. Le Terrier signature est devenu mon rituel du vendredi. Â»</p>
+            <p class="review__author">â€” Thomas R.</p>
+          </div>
+
+          <div class="review reveal reveal-d3">
+            <p class="review__text">Â« L'ambiance est incroyable. LumiÃ¨re tamisÃ©e, musique parfaite, service au top. On reviendra c'est certain. Â»</p>
+            <p class="review__author">â€” Sophie & Marc</p>
+          </div>
+
+        </div>
+        <!-- LIEN GOOGLE REVIEWS â€” remplacer # par votre lien Google -->
+        <a href="#" class="btn" target="_blank" rel="noopener">Laisser un avis</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section-pad text-center">
+    <div class="container reveal">
+      <p class="stitle__sur">On vous attend</p>
+      <h2 class="stitle__main">PrÃªt Ã  entrer dans le repaire ?</h2>
+      <span class="gold-sep"></span>
+      <p class="cta-text">Mercredi au dimanche, de 17h Ã  minuit. PrÃ¨s de Codognan, Ã  15 minutes de NÃ®mes.</p>
+      <a href="contact.html" class="btn btn--filled">RÃ©server</a>
+    </div>
+  </section>
+
+  <!-- FLOATING CTA -->
+  <a href="contact.html" class="float-cta">RÃ©server</a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__logo">Le Terrier</p>
+    <p class="footer__tag">Bar Ã  Cocktails & Tapas â€” Speakeasy MÃ©diterranÃ©en</p>
+    <nav class="footer__links">
+      <a href="carte.html" class="footer__link">La Carte</a>
+      <a href="concept.html" class="footer__link">Le Concept</a>
+      <a href="evenements.html" class="footer__link">Ã‰vÃ©nements</a>
+      <a href="contact.html" class="footer__link">Contact</a>
+      <!-- INSTAGRAM â€” remplacer # par votre lien -->
+      <a href="#" class="footer__link" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="footer__legal">
+      L'abus d'alcool est dangereux pour la santÃ©. Ã€ consommer avec modÃ©ration.<br>
+      Â© 2026 Le Terrier â€” Tous droits rÃ©servÃ©s
+    </p>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>
